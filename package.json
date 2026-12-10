@@ -20,7 +20,7 @@
 		"url": "https://github.com/Fedora-Fr/ttf-borsalinux-fr/issues"
 	},
 	"dependencies": {
-		"@fontsource-variable/montserrat": "^5.2.8",
+		"@fontsource-variable/montserrat": "^5.3.1",
 		"@fontsource-variable/open-sans": "^5.2.7"
 	},
 	"devDependencies": {
